@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <!-- Bird feet -->
+  <path d="M98 164 L94 192 L78 198 M94 192 L106 198" stroke="#111111" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 164 L130 192 L116 198 M130 192 L144 198" stroke="#111111" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tail feathers -->
+  <path d="M148 134 L188 120 L166 138 L184 148 L146 154 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Gull body -->
+  <path d="M74 102 C72 64, 92 40, 118 44 C140 48, 148 70, 146 102 L150 144 C144 166, 90 172, 76 146 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Striped sailor shirt -->
+  <path d="M76 96 L146 96 L148 140 C134 152, 92 152, 76 140 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M77 108 L146 108 M77 122 L147 122 M80 135 L145 135" stroke="#111111" stroke-width="7"/>
+  <!-- Gull head beak -->
+  <path d="M78 62 L38 72 C34 78, 42 84, 54 82 L82 78 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Little sailor beanie -->
+  <path d="M90 46 C96 28, 128 28, 134 46 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M108 30 L114 22" stroke="#111111" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Happy closed eye -->
+  <path d="M96 64 C102 70, 112 70, 116 64" stroke="#111111" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Right wing holding coffee cup & croissant -->
+  <path d="M144 102 C164 96, 178 102, 182 114 C170 120, 154 124, 144 118" fill="#FCFCFC" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M168 78 L192 78 L190 99 C188 102, 172 102, 170 99 Z" fill="#FCFCFC" stroke="#111111" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M192 82 C200 82, 200 94, 191 94" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+  <path d="M177 69 C174 62, 182 58, 179 52" stroke="#111111" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Left wing resting -->
+  <path d="M76 106 C58 112, 54 128, 70 132" stroke="#111111" stroke-width="5.5" stroke-linecap="round"/>
+</svg>

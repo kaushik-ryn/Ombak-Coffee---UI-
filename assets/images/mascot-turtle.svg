@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <!-- Legs & heavy black boots -->
+  <path d="M90 156 L88 182 M126 156 L128 182" stroke="#111111" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M72 180 L102 180 L102 198 L68 198 C66 190, 68 184, 72 180 Z" fill="#111111" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M118 180 L148 180 C152 184, 154 190, 152 198 L118 198 Z" fill="#111111" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Turtle shell behind back -->
+  <path d="M120 76 C164 78, 178 128, 142 152 L116 146 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M138 92 L152 104 L144 128 L128 124 M152 104 L164 114 M144 128 L156 138" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Shorts -->
+  <path d="M78 134 L138 134 L138 164 L110 156 L78 164 Z" fill="#111111" stroke="#111111" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Torso with chill stripes -->
+  <path d="M78 90 C84 78, 128 78, 134 90 L138 136 L78 136 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M108 82 L108 134 M88 106 L102 106 M114 106 L128 106 M86 122 L102 122 M114 122 L130 122" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+  <!-- Turtle head -->
+  <path d="M84 84 C82 62, 86 42, 108 40 C128 38, 134 52, 128 66 C122 76, 118 82, 114 86 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Tiny cap -->
+  <path d="M82 44 C90 26, 118 24, 126 42 C112 46, 94 46, 82 44 Z" fill="#FCFCFC" stroke="#111111" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M122 40 L136 44" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <!-- Relaxed closed eye & smile -->
+  <path d="M102 54 C106 58, 114 58, 118 54" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+  <path d="M110 68 C118 72, 126 68, 128 62" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+  <!-- Left arm resting lazily on belly -->
+  <path d="M80 96 C60 106, 56 128, 76 132" stroke="#111111" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Right arm holding mug -->
+  <path d="M134 96 C152 104, 162 110, 170 106" stroke="#111111" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M168 88 L192 88 L190 112 C188 116, 172 116, 170 112 Z" fill="#FCFCFC" stroke="#111111" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M192 94 C200 94, 200 106, 191 106" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+  <path d="M177 78 C173 70, 182 66, 179 58" stroke="#111111" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M186 77 C182 70, 191 66, 188 59" stroke="#111111" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

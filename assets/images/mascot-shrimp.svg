@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <!-- Antennae -->
+  <path d="M118 44 C132 22, 158 18, 174 28" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M108 46 C96 20, 74 16, 62 28" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <!-- Curved shrimp tail -->
+  <path d="M76 122 C44 122, 28 100, 32 76 C44 82, 54 78, 54 68 C62 84, 72 94, 86 98" fill="#FCFCFC" stroke="#111111" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Tail fan -->
+  <path d="M32 76 C22 70, 18 60, 26 52 C34 56, 38 64, 38 72" fill="#FCFCFC" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M32 78 C20 82, 16 92, 24 98 C32 94, 38 86, 38 78" fill="#FCFCFC" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Tail segments -->
+  <path d="M52 108 C58 98, 66 96, 72 100" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 94 C48 88, 56 88, 60 94" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+  <!-- Running legs -->
+  <path d="M104 148 C96 168, 84 182, 66 188" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+  <path d="M126 146 C138 164, 150 176, 162 184" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+  <!-- Boots -->
+  <path d="M52 180 C52 190, 58 200, 68 198 L78 194 C80 186, 72 178, 64 176 Z" fill="#111111" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M156 178 L178 182 C182 190, 178 198, 168 198 L152 194 C150 186, 152 180, 156 178 Z" fill="#111111" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Shrimp torso & head -->
+  <path d="M84 96 C80 62, 96 34, 120 34 C140 34, 146 54, 144 82 C142 110, 142 132, 134 146 L94 146 C82 136, 76 116, 84 96 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Black chef / waiter shorts & apron -->
+  <path d="M90 124 L138 124 L136 150 L114 144 L92 150 Z" fill="#111111" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M94 96 L136 96 L142 132 C126 138, 104 138, 88 132 Z" fill="#FCFCFC" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M100 96 L96 80 M128 96 L132 82" stroke="#111111" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Smiling shrimp face -->
+  <circle cx="112" cy="60" r="4.5" fill="#111111"/>
+  <circle cx="131" cy="58" r="4.5" fill="#111111"/>
+  <path d="M114 72 C122 80, 134 78, 138 70" stroke="#111111" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Cheek mark -->
+  <path d="M102 68 L108 66" stroke="#111111" stroke-width="3" stroke-linecap="round"/>
+  <!-- Back arm swinging -->
+  <path d="M94 106 C78 112, 70 124, 72 136" stroke="#111111" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="72" cy="140" r="7" fill="#FCFCFC" stroke="#111111" stroke-width="4.5"/>
+  <!-- Front arm holding tray -->
+  <path d="M138 104 C156 106, 168 102, 174 92" stroke="#111111" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="174" cy="92" r="6.5" fill="#FCFCFC" stroke="#111111" stroke-width="4.5"/>
+  <!-- Tray -->
+  <ellipse cx="174" cy="83" rx="28" ry="6.5" fill="#FCFCFC" stroke="#111111" stroke-width="5"/>
+  <!-- Steaming coffee cup -->
+  <path d="M161 60 L185 60 L182 81 C181 84, 165 84, 164 81 Z" fill="#FCFCFC" stroke="#111111" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M185 64 C194 64, 194 76, 183 76" stroke="#111111" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="173" cy="60" rx="12" ry="3.2" fill="#111111"/>
+  <!-- Steam -->
+  <path d="M168 50 C164 42, 172 38, 169 30" stroke="#111111" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M179 49 C175 41, 183 37, 180 30" stroke="#111111" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roasts & Beans — OMBAK COFFEE®</title>
+  <meta name="description" content="Shop Indonesian single-origin coffee bags: Blue Giant, Sunup Tide, and Drift Wood from Aceh, Toraja, Flores, and Java." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=Gelasio:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <!-- Reusable SVG Symbols (Wave Egg Stamp & Circular Seals) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="ombak-wave-egg" viewBox="0 0 120 80">
+        <path d="M16 48 C6 26, 38 6, 76 10 C108 13, 118 32, 106 54 C94 74, 32 76, 16 48 Z" fill="#FFAF63"/>
+        <path d="M29 52 C40 30, 56 18, 63 24 C69 30, 54 44, 62 49 C70 54, 83 36, 94 34" stroke="#111111" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </symbol>
+
+      <symbol id="ombak-shine-seal" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="46" fill="#F4F197"/>
+        <g stroke="#111111" stroke-width="2.5" stroke-linecap="round">
+          <line x1="50" y1="30" x2="50" y2="70"/>
+          <line x1="30" y1="50" x2="70" y2="50"/>
+          <line x1="36" y1="36" x2="64" y2="64"/>
+          <line x1="64" y1="36" x2="36" y2="64"/>
+        </g>
+        <path id="sealTextPath" d="M50,50 m-33,0 a33,33 0 1,1 66,0 a33,33 0 1,1 -66,0" fill="none"/>
+        <text font-family="DM Sans, sans-serif" font-size="8.2" font-weight="800" fill="#111111" letter-spacing="1.2">
+          <textPath href="#sealTextPath" startOffset="0%">INDONESIAN SHINE PRODUCT • </textPath>
+        </text>
+      </symbol>
+
+      <symbol id="ombak-triangle-sign" viewBox="0 0 260 278">
+        <path d="M36 16 Q130 6 224 16 Q252 20 242 52 L148 256 Q130 282 112 256 L18 52 Q8 20 36 16 Z" fill="#1A6DA9"/>
+        <path d="M40 12 Q130 2 220 12 Q248 16 238 48 L146 248 Q130 272 114 248 L22 48 Q12 16 40 12 Z" fill="#64B3EC" stroke="#FCFCFC" stroke-width="3"/>
+        <text x="130" y="74" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="52" fill="#FCFCFC" letter-spacing="-2.5">OMBAK</text>
+        <text x="130" y="109" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="31" font-weight="700" fill="#111518">coffee</text>
+        <circle cx="52" cy="99" r="5" fill="#FCFCFC"/>
+        <circle cx="208" cy="99" r="5" fill="#FCFCFC"/>
+        <circle cx="72" cy="142" r="24" fill="#FFAF63" stroke="#111111" stroke-width="2"/>
+        <text x="72" y="139" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="7.5" font-weight="800" fill="#111111">OPEN</text>
+        <text x="72" y="150" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="800" fill="#111111">24H</text>
+        <g transform="translate(88,108) scale(0.56)">
+          <path d="M72 86 C72 52, 96 36, 122 44 C146 52, 152 78, 148 112 L144 134 L82 134 L76 108 C64 106, 62 92, 72 86 Z" fill="#FCFCFC" stroke="#111111" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M68 50 C88 42, 132 42, 152 50 C142 58, 78 58, 68 50 Z" fill="#FCFCFC" stroke="#111111" stroke-width="6.5" stroke-linejoin="round"/>
+          <path d="M86 48 C88 26, 128 24, 132 48 Z" fill="#FCFCFC" stroke="#111111" stroke-width="6.5" stroke-linejoin="round"/>
+          <path d="M86 72 C92 66, 102 66, 106 72" stroke="#111111" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <path d="M76 92 C86 102, 104 100, 112 90" stroke="#111111" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <path d="M82 114 C62 118, 52 108, 48 96" stroke="#111111" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+          <path d="M36 74 L58 74 L56 92 C54 96, 40 96, 38 92 Z" fill="#FCFCFC" stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+        </g>
+        <use href="#ombak-wave-egg" x="103" y="196" width="54" height="36" transform="rotate(-14 130 214)"/>
+      </symbol>
+    </defs>
+  </svg>
+  <!-- Announcement Marquee -->
+  <div class="marquee-bar" aria-label="Brand announcements">
+    <div class="marquee-track">
+      <span>Open 24 Hours at Pantai Biru</span><span class="marquee-dot"></span>
+      <span>Real Indonesian Beans · Aceh · Toraja · Flores · Java</span><span class="marquee-dot"></span>
+      <span>Sip by the Bay. Love the Shore.</span><span class="marquee-dot"></span>
+      <span>Use code HIGHSWELL for 10% off your coffee bag</span><span class="marquee-dot"></span>
+      <span>Sea You in the High Tide</span><span class="marquee-dot"></span>
+      <span>Open 24 Hours at Pantai Biru</span><span class="marquee-dot"></span>
+      <span>Real Indonesian Beans · Aceh · Toraja · Flores · Java</span><span class="marquee-dot"></span>
+      <span>Sip by the Bay. Love the Shore.</span><span class="marquee-dot"></span>
+      <span>Use code HIGHSWELL for 10% off your coffee bag</span><span class="marquee-dot"></span>
+      <span>Sea You in the High Tide</span><span class="marquee-dot"></span>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Ombak Coffee Home">
+        <svg class="wave-egg-mark" aria-hidden="true"><use href="#ombak-wave-egg"/></svg>
+        <span class="brand-text-stack">
+          <span class="brand-word">OMBAK<sup>®</sup></span>
+          <span class="brand-sub">coffee</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="roasts.html" class="active" aria-current="page">Roasts</a>
+        <a href="menu.html">Café Menu</a>
+        <a href="crew.html">The Regulars</a>
+        <a href="visit.html">Visit Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="tide-pill" id="tideToggleBtn" title="Cycle shore report">
+          <span class="tide-dot"></span>
+          <span id="tideLabel">SLOW TIDE · 28°C</span>
+        </button>
+
+        <button class="cart-btn" id="openCartBtn" aria-label="Open order bag">
+          <span>Bag</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="index.html">Home</a>
+      <a href="roasts.html" class="active">Roasts</a>
+      <a href="menu.html">Café Menu</a>
+      <a href="crew.html">The Regulars</a>
+      <a href="visit.html">Visit Us</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <div class="page-breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Roasts & Beans</span></div>
+          <h1 class="page-hero-title">Our <em>Hearty</em> Family~</h1>
+          <p class="page-hero-sub">
+            100% Indonesian single-origin coffees sourced from Aceh, Toraja, Flores, and Java — small-batch roasted and sealed in our signature matte shore bags.
+          </p>
+        </div>
+        <img class="page-hero-sticker" src="assets/images/mascot-octopus.png" alt="Olli the Blue Giant octopus mascot" />
+      </div>
+    </section>
+
+    <section class="roasts-section" id="roasts">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="section-eyebrow sunrise">Origin: Indonesia</span>
+            <h2 class="section-title">Shop Signature <em>Bags</em></h2>
+            <p class="section-subtitle">
+              Choose whole bean or dialed grind, pick your crew size, and click <strong>Brew Guide</strong> for coastal recipes.
+            </p>
+          </div>
+          <div class="filter-pills" id="roastFilters" role="tablist" aria-label="Filter roasts">
+            <button class="filter-pill active" data-filter="all">All Roasts</button>
+            <button class="filter-pill" data-filter="dark">Dark</button>
+            <button class="filter-pill" data-filter="light">Light</button>
+            <button class="filter-pill" data-filter="medium">Medium</button>
+          </div>
+        </div>
+        <div class="roasts-grid" id="roastsGrid"></div>
+      </div>
+    </section>
+
+    <section class="menu-section" style="background:var(--white);">
+      <div class="container">
+        <span class="section-eyebrow gold">Quick Guide</span>
+        <h2 class="section-title">Compare the <em>Three Waves</em></h2>
+        <p class="section-subtitle">Not sure which bag belongs in your beach tote? Match your morning mood below.</p>
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Roast</th>
+                <th>Origin</th>
+                <th>Roast & Process</th>
+                <th>Strength</th>
+                <th>Best For</th>
+                <th>Tasting Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="compare-dot" style="background:#64B3EC;"></span><strong>Blue Giant (01)</strong></td>
+                <td>Aceh & Toraja</td>
+                <td>Dark · Full Washed</td>
+                <td>●●●●○ (4/5)</td>
+                <td>Iced Latte & Espresso</td>
+                <td>Sea salt, Dark Chocolate, Cedarwood</td>
+              </tr>
+              <tr>
+                <td><span class="compare-dot" style="background:#F4F197;"></span><strong>Sunup Tide (02)</strong></td>
+                <td>Flores — Bajawa</td>
+                <td>Light · Honey Process</td>
+                <td>●●○○○ (2/5)</td>
+                <td>Pour Over & Tonic</td>
+                <td>Sea spray citrus, Wild Honey, Jasmine</td>
+              </tr>
+              <tr>
+                <td><span class="compare-dot" style="background:#9D7856;"></span><strong>Drift Wood (03)</strong></td>
+                <td>Java — Ijen Plateau</td>
+                <td>Medium · Natural Sun-Dried</td>
+                <td>●●●○○ (3/5)</td>
+                <td>Flat White & Cold Brew</td>
+                <td>Caramelized sugar, Toasted Almond, Cocoa</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="origins-section" id="origins">
+      <div class="container">
+        <span class="section-eyebrow" style="background:var(--light-gold); color:var(--ink);">From the Archipelago</span>
+        <h2 class="section-title" style="color:var(--white);">Four Highlands. <em>One Slow Wave.</em></h2>
+        <p class="section-subtitle">
+          Tap any island pin or region below to explore the elevations, harvests, and tasting signatures behind every bag of Ombak.
+        </p>
+
+        <div class="origins-grid">
+          <div class="origin-map-box">
+            <svg class="origin-map-svg" viewBox="0 0 640 330" fill="none" role="img" aria-label="Stylized map of Indonesia highlighting Aceh, Java, Flores, and Toraja">
+              <path d="M24 275 Q56 263, 88 275 T152 275" stroke="rgba(255,255,255,0.2)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M470 68 Q502 56, 534 68 T598 68" stroke="rgba(255,255,255,0.2)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M180 48 Q210 38, 240 48" stroke="rgba(255,255,255,0.18)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M84 94 L126 112 L192 178 L236 220 L214 234 L158 196 L108 148 L72 110 Z" fill="rgba(252,252,252,0.22)" stroke="#FCFCFC" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M246 236 L302 232 L364 240 L396 248 L392 260 L330 256 L248 250 Z" fill="rgba(252,252,252,0.22)" stroke="#FCFCFC" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M406 248 L430 248 L432 258 L406 258 Z" fill="rgba(252,252,252,0.18)" stroke="#FCFCFC" stroke-width="1.8"/>
+              <path d="M442 250 L470 249 L472 259 L442 260 Z" fill="rgba(252,252,252,0.18)" stroke="#FCFCFC" stroke-width="1.8"/>
+              <path d="M480 251 L534 248 L536 260 L480 262 Z" fill="rgba(252,252,252,0.26)" stroke="#FCFCFC" stroke-width="2.2"/>
+              <path d="M276 96 L342 82 L386 112 L374 176 L318 188 L272 162 Z" fill="rgba(252,252,252,0.14)" stroke="rgba(252,252,252,0.55)" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M432 108 L484 102 L478 134 L504 148 L490 166 L464 154 L468 192 L450 198 L442 152 L428 134 Z" fill="rgba(252,252,252,0.24)" stroke="#FCFCFC" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M548 164 L608 178 L616 218 L576 212 L546 188 Z" fill="rgba(252,252,252,0.12)" stroke="rgba(252,252,252,0.45)" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M118 120 Q220 65, 332 242" stroke="#FFAF63" stroke-width="1.8" stroke-dasharray="5 6" opacity="0.65"/>
+              <path d="M332 242 Q415 200, 492 256" stroke="#F4F197" stroke-width="1.8" stroke-dasharray="5 6" opacity="0.65"/>
+              <path d="M468 162 Q488 212, 492 256" stroke="#B8D6FE" stroke-width="1.8" stroke-dasharray="5 6" opacity="0.65"/>
+              <g id="mapPins"></g>
+            </svg>
+          </div>
+          <div>
+            <div class="origin-selector-row" id="originTabs"></div>
+            <div class="origin-detail-card" id="originDetailCard"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-sign-stage">
+        <span class="footer-side-quote">Thank You</span>
+        <div class="footer-sign-wrap">
+          <svg viewBox="0 0 260 278" width="100%" height="100%"><use href="#ombak-triangle-sign"/></svg>
+        </div>
+        <span class="footer-side-quote">‘Sea’ You</span>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <a href="index.html" class="brand-lockup" style="margin-bottom:0.85rem;">
+            <svg class="wave-egg-mark" aria-hidden="true"><use href="#ombak-wave-egg"/></svg>
+            <span class="brand-text-stack">
+              <span class="brand-word" style="color:var(--white);">OMBAK<sup>®</sup></span>
+              <span class="brand-sub" style="color:rgba(255,255,255,0.82);">coffee</span>
+            </span>
+          </a>
+          <p style="font-size:0.88rem; opacity:0.88; max-width:30ch; margin:0;">
+            Beachside specialty coffee shop & roastery. Real Indonesian beans. Seriously good vibes. Open 24 hours at Pantai Biru.
+          </p>
+        </div>
+
+        <div>
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="roasts.html">Signature Roasts</a></li>
+            <li><a href="menu.html">Café Menu</a></li>
+            <li><a href="crew.html">The Regulars & Story</a></li>
+            <li><a href="visit.html">Visit Pantai Biru</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Visit & Contact</h5>
+          <ul>
+            <li>Pantai Biru Shore Road #01</li>
+            <li>Open 24 Hours · Every Day</li>
+            <li>hello@ombakcoffee.com</li>
+            <li>@ombakcoffee</li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Tide & Roast Notes</h5>
+          <p style="font-size:0.85rem; opacity:0.88; margin:0;">
+            New highland drops & morning swell alerts — zero spam, just coffee.
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="you@beachmail.com" required />
+            <button type="submit" class="btn btn-sunrise" style="padding:0.62rem 1.15rem; font-size:0.84rem; box-shadow:none;">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom-meta">
+        <span>© 2026 OMBAK COFFEE®. All rights reserved.</span>
+        <span>UI Showcase Concept — Client-side demo, no backend.</span>
+      </div>
+    </div>
+
+    <div class="footer-giant-watermark" aria-hidden="true">OMBAK</div>
+  </footer>
+
+  <!-- Shared Modal / Drawer Backdrop -->
+  <div class="overlay-backdrop" id="backdrop"></div>
+
+  <!-- Interactive Slide-Over Order Bag Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag drawer">
+    <div class="drawer-header">
+      <h3>Your Shore Bag</h3>
+      <button class="close-icon-btn" id="closeCartBtn" aria-label="Close bag">×</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Promo code (try HIGHSWELL)" />
+        <button class="btn btn-ink" id="applyPromoBtn" style="padding:0.5rem 0.95rem; font-size:0.8rem;">Apply</button>
+      </div>
+      <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+      <div class="summary-row" id="discountRow" style="display:none; color:var(--deep-sea); font-weight:700;">
+        <span>HIGHSWELL (10% off)</span><span id="cartDiscount">-$0.00</span>
+      </div>
+      <div class="summary-row"><span>Shore Delivery</span><span id="cartShipping">Free</span></div>
+      <div class="summary-row total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+      <button class="btn btn-sunrise" id="checkoutBtn" style="width:100%;">
+        Place Mock Order
+      </button>
+    </div>
+  </aside>
+
+  <!-- Centered Detail Modal -->
+  <div class="modal-dialog" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; margin-bottom:0.85rem;">
+      <div>
+        <span class="section-eyebrow" id="modalEyebrow" style="margin-bottom:0.35rem;">Details</span>
+        <h3 id="modalTitle" style="font-family:var(--font-serif); font-size:1.65rem; margin:0;"></h3>
+      </div>
+      <button class="close-icon-btn" id="closeModalBtn" aria-label="Close dialog">×</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="data.js?v=3"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
